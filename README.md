@@ -2,6 +2,10 @@
 
 为中文用户整理 AI 会员的费用、交付和账单问题。这里提供可复核的算例、操作清单和官方资料。
 
+### [在线计算器 · 对比两份 AI 会员报价](https://muyugpt-labs.github.io/ai-cost/)
+
+输入价格、汇率和手续费，比较月付、每 30 天扣款和年付的实际支出。支持离线使用。 [源码与验算表](https://github.com/MuyuGPT-Labs/ai-cost)
+
 ### [GPT 充值指南 · ChatGPT Plus 与 Pro](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide)
 
 | 你的问题 | 直接查看 |
