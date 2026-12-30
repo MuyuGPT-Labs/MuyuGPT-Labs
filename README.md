@@ -13,7 +13,7 @@ MuyuGPT 提供 ChatGPT、Claude、Gemini 和 Grok 的第三方会员服务。我
 | [ChatGPT · Go / Plus / Pro](https://muyugpt.com/chatgpt?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_chatgpt) | 是给原账号充值，还是需要 API 额度？两者分开计费 | 在目标账号内核对会员档位和有效期 |
 | [Claude · Pro / Max](https://muyugpt.com/claude?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_claude) | 账号是否满足受理条件？商品页另列退款申请人、扣费和失败处理，未确认前先别付款 | 在 Claude 账户中核对实际方案及服务期 |
 | [Gemini · Google AI 会员](https://muyugpt.com/gemini?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_gemini) | 升级本人 Google 账号，还是交付另一个账号？看清月付或年付 | 在约定的 Google 账号中打开 Google One 核验 |
-| [Grok · SuperGrok](https://muyugpt.com/grok?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_grok) | 需要标准版还是 Heavy？已有订阅何时到期？ | 在 Grok 设置里核对档位和下次计费时间 |
+| [Grok 会员](https://muyugpt.com/grok?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_grok) | 核对结算页套餐全名、使用期限和已有订阅到期日。名称不一致时先确认 | 在 Grok 设置里核对档位和下次计费时间 |
 
 商品说明与通用条款有差异时，先向商户确认具体订单适用的规则并留存记录。请勿在公开 Issue 提交订单号、密码或验证码。
 
