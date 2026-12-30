@@ -1,20 +1,29 @@
-# MuyuGPT Labs ｜ AI 订阅实验室
+# MuyuGPT Labs ｜ AI 会员选购与充值指南
 
-为中文用户整理 AI 会员的费用、交付和账单问题。这里提供可复核的算例、操作清单和官方资料。
+MuyuGPT 提供 ChatGPT、Claude、Gemini 和 Grok 的第三方会员服务。我们在这里整理商品差异、付款流程和到账核验方法，与各模型厂商无官方隶属关系。
 
-### [在线计算器 · 对比两份 AI 会员报价](https://muyugpt-labs.github.io/ai-cost/)
+**已经付款？** [查询 MuyuGPT 订单](https://muyugpt.com/order) · [查扣款和交付状态](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#muyu) · [查看售后条款](https://muyugpt.com/legal)
 
-输入价格、汇率和手续费，比较月付、每 30 天扣款和年付的实际支出。支持离线使用。 [源码与验算表](https://github.com/MuyuGPT-Labs/ai-cost)
+## 想开通哪个会员？
 
-### [GPT 充值指南 · ChatGPT Plus 与 Pro](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide)
+点击产品名查看官网当期价格和可选套餐。付款前先核对账号归属、服务期限、实付金额及售后条件。
 
-| 你的问题 | 直接查看 |
-| --- | --- |
-| 该买聊天会员，还是 API 额度？ | [核对用途与计费对象](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide) |
-| 网页、Apple、Google Play 或第三方怎么选？ | [四种付款渠道对照](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#channel) |
-| 付款成功，账号仍显示 Free？ | [四步核验到账情况](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#free) |
-| 同一个月扣了两次钱？ | [服务期对照与退款入口](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#double) |
-| 如何把不同币种的月费换算成年预算？ | [复制 Excel 计算表](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#budget) |
+| 商品与套餐 | 下单前先问 | 交付后怎么验收 |
+| --- | --- | --- |
+| [ChatGPT · Go / Plus / Pro](https://muyugpt.com/chatgpt?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_chatgpt) | 是给原账号充值，还是需要 API 额度？两者分开计费 | 在目标账号内核对会员档位和有效期 |
+| [Claude · Pro / Max](https://muyugpt.com/claude?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_claude) | 账号是否满足受理条件？商品页另列退款申请人、扣费和失败处理，未确认前先别付款 | 在 Claude 账户中核对实际方案及服务期 |
+| [Gemini · Google AI 会员](https://muyugpt.com/gemini?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_gemini) | 升级本人 Google 账号，还是交付另一个账号？看清月付或年付 | 在约定的 Google 账号中打开 Google One 核验 |
+| [Grok · SuperGrok](https://muyugpt.com/grok?utm_source=github&utm_medium=referral&utm_campaign=subscription_guide&utm_content=profile_grok) | 需要标准版还是 Heavy？已有订阅何时到期？ | 在 Grok 设置里核对档位和下次计费时间 |
+
+商品说明与通用条款有差异时，先向商户确认具体订单适用的规则并留存记录。请勿在公开 Issue 提交订单号、密码或验证码。
+
+### [GPT 充值教程 · 支付宝和微信付款前后怎么查](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide)
+
+[四种付款渠道](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#channel) · [付款后仍显示 Free](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#free) · [同月扣款两次](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#double) · [售后核查模板](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide#support)
+
+### [两份报价哪份更省？打开在线计算器](https://muyugpt-labs.github.io/ai-cost/)
+
+输入单价、汇率和手续费，分别比较月付、每 30 天付款和年付。支持离线运行。[源码与验算表](https://github.com/MuyuGPT-Labs/ai-cost)
 
 ### ChatGPT、Claude、Gemini 和 Grok 怎么选？
 
@@ -31,5 +40,3 @@
 ---
 
 [MuyuGPT 官网](https://muyugpt.com/) · [中文知识库](https://muyugpt.com/blog/) · [反馈教程问题](https://github.com/MuyuGPT-Labs/chatgpt-recharge-guide/issues)
-
-由第三方服务商 MuyuGPT 独立维护，与上述厂商无官方隶属关系。公开反馈请隐去订单号、账号和付款资料。
